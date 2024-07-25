@@ -1,0 +1,1 @@
+This page provides detailed documentation of the available API endpoints in the project.
