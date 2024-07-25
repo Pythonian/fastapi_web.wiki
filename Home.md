@@ -1,8 +1,8 @@
-Welcome to the FastAPI Project Wiki! This Wiki is designed to provide in-depth information to help you understand, set up, and contribute to the project effectively.
+Welcome to the FastAPI Web Project Wiki! This Wiki is intended to provide more information to help you understand, set up, and contribute to the project.
 
 **Overview**
 
-This project is built with [FastAPI](https://fastapi.tiangolo.com/), a modern, fast (high-performance), web framework for building APIs with Python 3.10+ based on standard Python type hints.
+This project is built with [FastAPI](https://fastapi.tiangolo.com/), a modern web framework for building APIs based on standard Python type hints.
 
 **Navigation**
 
